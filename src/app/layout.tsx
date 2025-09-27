@@ -3,7 +3,7 @@ import { Toaster } from "@/components/ui/toaster"
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Ballerine AI',
+  title: 'Ballerine Studio',
   description: 'Elegant Ballet Services with AI-Powered Tools',
 };
 

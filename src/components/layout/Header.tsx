@@ -29,7 +29,7 @@ export function Header() {
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-6 flex items-center gap-2">
           <Sparkles className="h-6 w-6 text-primary" />
-          <span className="font-headline text-xl font-bold">Ballerine AI</span>
+          <span className="font-headline text-xl font-bold">Ballerine Studio</span>
         </Link>
         <nav className="hidden items-center gap-6 text-sm md:flex">
           {navLinks.map((link) => (
@@ -53,7 +53,7 @@ export function Header() {
             <SheetContent side="right">
               <Link href="/" className="mr-6 flex items-center gap-2">
                 <Sparkles className="h-6 w-6 text-primary" />
-                <span className="font-headline text-xl font-bold">Ballerine AI</span>
+                <span className="font-headline text-xl font-bold">Ballerine Studio</span>
               </Link>
               <div className="grid gap-6 text-lg font-medium mt-8">
                 {navLinks.map((link) => (

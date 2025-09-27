@@ -1,1 +1,5 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/ai-pose-feedback.ts';
+import '@/ai/flows/ai-choreography-suggestion.ts';

@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { Menu, Sparkles } from 'lucide-react';
 import { navLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger, SheetClose } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetTrigger, SheetClose, SheetTitle } from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
 
 export function Header() {
@@ -51,6 +51,7 @@ export function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="bg-card">
+               <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
               <Link href="/" className="mr-6 flex items-center gap-2">
                 <Sparkles className="h-6 w-6 text-primary" />
                 <span className="font-headline text-xl font-bold">Ballerine Studio</span>

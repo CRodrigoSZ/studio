@@ -16,7 +16,7 @@ export function Instructors() {
         {instructors.map((instructor) => {
           const image = getImage(instructor.imageId);
           return (
-            <Card key={instructor.name} className="text-center flex flex-col items-center pt-8 hover:shadow-lg transition-shadow">
+            <Card key={instructor.name} className="text-center flex flex-col items-center pt-8 hover:shadow-lg transition-shadow bg-card">
               <CardHeader className="items-center">
                 {image && (
                    <Avatar className="h-24 w-24 mb-4">

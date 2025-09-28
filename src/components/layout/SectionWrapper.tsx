@@ -9,12 +9,16 @@ type SectionWrapperProps = {
   className?: string;
   titleClassName?: string;
   contentClassName?: string;
+  isInsideCard?: boolean;
 };
 
-export function SectionWrapper({ id, title, subtitle, children, className, titleClassName, contentClassName }: SectionWrapperProps) {
+export function SectionWrapper({ id, title, subtitle, children, className, titleClassName, contentClassName, isInsideCard }: SectionWrapperProps) {
+  const wrapperClasses = cn("w-full py-12 md:py-24 lg:py-32", className, { 'bg-card': isInsideCard });
+  const containerClasses = cn("container px-4 md:px-6");
+
   return (
-    <section id={id} className={cn("w-full py-12 md:py-24 lg:py-32", className)}>
-      <div className="container px-4 md:px-6">
+    <section id={id} className={wrapperClasses}>
+      <div className={containerClasses}>
         {(title || subtitle) && (
           <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
             <div className="space-y-2">

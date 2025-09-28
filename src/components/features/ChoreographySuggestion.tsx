@@ -56,7 +56,7 @@ export function ChoreographySuggestion() {
   };
 
   return (
-    <Card className="w-full">
+    <Card className="w-full bg-card">
       <CardHeader>
         <CardTitle>AI Choreography Helper</CardTitle>
         <CardDescription>
@@ -138,7 +138,7 @@ export function ChoreographySuggestion() {
             </form>
           </Form>
 
-          <div className="rounded-lg border bg-muted/30 p-4 space-y-2 min-h-[200px]">
+          <div className="rounded-lg border bg-background/50 p-4 space-y-2 min-h-[200px]">
              <h3 className="font-semibold">Generated Steps</h3>
             {isLoading && (
               <div className="flex flex-col items-center justify-center h-full text-muted-foreground">

@@ -65,7 +65,7 @@ export function PoseFeedback() {
   };
 
   return (
-    <Card className="w-full">
+    <Card className="w-full bg-card">
       <CardHeader>
         <CardTitle>AI Pose Analysis</CardTitle>
         <CardDescription>
@@ -106,7 +106,7 @@ export function PoseFeedback() {
             </Button>
           </div>
 
-          <div className="rounded-lg border bg-muted/30 p-4 space-y-4 min-h-[200px]">
+          <div className="rounded-lg border bg-background/50 p-4 space-y-4 min-h-[200px]">
             <h3 className="font-semibold">Feedback</h3>
             {isLoading && (
               <div className="flex flex-col items-center justify-center h-full text-muted-foreground">

@@ -9,7 +9,7 @@ export function Gallery() {
       id="gallery"
       title="In the Studio"
       subtitle="A glimpse into the beauty and dedication of our dancers."
-      className="bg-card"
+      className="bg-background"
     >
       <div className="columns-2 gap-4 sm:columns-3">
         {galleryImageIds.map((id, index) => {
@@ -17,7 +17,7 @@ export function Gallery() {
           if (!image) return null;
           return (
             <div key={id} className="mb-4 break-inside-avoid">
-               <Card className="overflow-hidden group">
+               <Card className="overflow-hidden group bg-card">
                   <Image
                     src={image.imageUrl}
                     alt={image.description}

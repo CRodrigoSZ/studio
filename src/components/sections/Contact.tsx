@@ -46,8 +46,8 @@ export function Contact() {
   };
 
   return (
-    <SectionWrapper id="contact" className="bg-card">
-      <Card className="max-w-2xl mx-auto shadow-none border-0 md:border md:shadow-lg">
+    <SectionWrapper id="contact" className="bg-background">
+      <Card className="max-w-2xl mx-auto shadow-lg bg-card">
         <CardHeader className="text-center">
           <CardTitle className="font-headline text-3xl sm:text-4xl">Get in Touch</CardTitle>
           <CardDescription>Have a question or want to book a class? Send us a message.</CardDescription>

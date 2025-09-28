@@ -50,7 +50,7 @@ export function Header() {
                 <span className="sr-only">Toggle navigation menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right">
+            <SheetContent side="right" className="bg-card">
               <Link href="/" className="mr-6 flex items-center gap-2">
                 <Sparkles className="h-6 w-6 text-primary" />
                 <span className="font-headline text-xl font-bold">Ballerine Studio</span>
@@ -69,7 +69,7 @@ export function Header() {
               </div>
             </SheetContent>
           </Sheet>
-          <Button asChild className="hidden md:inline-flex" variant="ghost">
+          <Button asChild className="hidden md:inline-flex" variant="outline">
              <a href="#contact">Book a Class</a>
           </Button>
         </div>

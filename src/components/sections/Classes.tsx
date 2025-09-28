@@ -9,11 +9,11 @@ export function Classes() {
       id="classes"
       title="Our Classes"
       subtitle="From foundational techniques to advanced pointe work, we offer classes for every level and age."
-      className="bg-card"
+      className="bg-background"
     >
       <div className="grid gap-8 md:grid-cols-2">
         {classes.map((item) => (
-          <Card key={item.title} className="flex flex-col transition-transform transform hover:-translate-y-1 hover:shadow-xl">
+          <Card key={item.title} className="flex flex-col transition-transform transform hover:-translate-y-1 hover:shadow-xl bg-card">
             <CardHeader>
               <CardTitle className="font-headline text-2xl">{item.title}</CardTitle>
               <CardDescription>{item.description}</CardDescription>
